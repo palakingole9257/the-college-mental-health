@@ -1,0 +1,6 @@
+{
+  "name": "Mindful Student",
+  "description": "A warm, responsive student mental-health and wellness web application with PHQ-4 check-ins, daily activity tracking, analytics, private journaling, AI companion chat, and campus support resources.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
